@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://klinstone23.github.io/guardian-landing/sitemap.xml
